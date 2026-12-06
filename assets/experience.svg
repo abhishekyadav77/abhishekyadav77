@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-label="Northern Railway internship — Face Identification Software">
+  <title>Northern Railway internship — Face Identification Software</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D2C"/><stop offset="1" stop-color="#090D16"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#38D9F5"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#8AA1BB" stroke-opacity=".065"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="148" rx="16" fill="url(#bg)" stroke="#283A4C"/>
+  <rect x="2" y="2" width="956" height="146" rx="15" fill="url(#grid)"/>
+  <rect x="23" y="20" width="104" height="108" rx="12" fill="#112A32" stroke="#26565D"/><g stroke="#38D9F5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="49" y="35" width="52" height="64" rx="10"/><path d="M56 46H94V66H56ZM49 78H101M60 110 67 99M90 110 83 99"/><circle cx="63" cy="87" r="3"/><circle cx="87" cy="87" r="3"/></g><text x="150" y="38" fill="#38D9F5" font-family="monospace" font-size="13" font-weight="600" >INTERNSHIP  /  INDUSTRY EXPERIENCE</text><text x="150" y="70" fill="#F5F8FC" font-family="sans-serif" font-size="29" font-weight="700" >Northern Railway</text><text x="150" y="95" fill="#B7CADD" font-family="sans-serif" font-size="18" font-weight="500" >Face Identification Software</text><text x="150" y="120" fill="#90A7BC" font-family="sans-serif" font-size="16" font-weight="400" >Computer vision • React–Flask integration • Attendance system</text>
+</svg>

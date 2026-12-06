@@ -1,0 +1,30 @@
+name: Update profile metrics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 3 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_activity.py
+      - name: Commit updated graphic
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity.svg
+          if git diff --cached --quiet; then
+            echo "No metric changes."
+          else
+            git commit -m "chore: refresh public GitHub metrics"
+            git push
+          fi

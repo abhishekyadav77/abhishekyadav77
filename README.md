@@ -1,295 +1,133 @@
-<h1 align="center">👋 Hey, I'm Abhishek Kumar Yadav</h1>
+<!-- ABHISHEK KUMAR YADAV / DEVELOPER SPACE -->
+<div align="center">
+  <img width="100%" src="./assets/header.svg" alt="Abhishek Kumar Yadav — Full-Stack Developer | B.Tech CSE | MERN | Open to Work"/>
+</div>
 
-<p align="center">
-  <b>B.Tech CSE · Full-Stack Developer · MERN Stack</b>
-</p>
+<div align="center">
+  <a href="https://abhishekyadav77.github.io/Portfolio/"><img width="24%" src="./assets/portfolio.svg" alt="Explore Portfolio"/></a>
+  <a href="./Abhishek_Kumar_Yadav_Resume.pdf"><img width="24%" src="./assets/resume.svg" alt="View Resume"/></a>
+  <a href="https://www.linkedin.com/in/abhishekyadav77a/"><img width="24%" src="./assets/linkedin.svg" alt="Connect on LinkedIn"/></a>
+  <a href="mailto:yadavvikky012@gmail.com"><img width="24%" src="./assets/email.svg" alt="Contact Abhishek"/></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+real-world+web+applications;MERN+Stack+%7C+Java+%7C+Backend;Turning+ideas+into+working+projects;Always+learning.+Always+building." />
-</p>
+  <p><a href="#featured-builds">Projects</a> · <a href="#toolkit">Tech Stack</a> · <a href="#experience">Experience</a> · <a href="#engineering-activity">Activity</a> · <a href="https://github.com/abhishekyadav77">GitHub</a> · <a href="https://leetcode.com/u/abhishekyadav77/">LeetCode</a></p>
+</div>
 
-<p align="center">
-  <a href="https://github.com/abhishekyadav77">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abhishekyadav77a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://abhishekyadav77.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-58A6FF?style=flat-square&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="mailto:yadavvikky012@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="./Abhishek_Kumar_Yadav_Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-Download-58A6FF?style=flat-square&logo=readthedocs&logoColor=white"/>
-  </a>
-</p>
+## About
 
+I'm **Abhishek Kumar Yadav**, a B.Tech Computer Science & Engineering student at **BBDITM, Lucknow**. I develop full-stack applications with the MERN stack and work with Java, Python, REST APIs and relational and NoSQL databases.
 
----
+I enjoy building usable interfaces, connecting them to backend services and turning ideas into working applications.
 
-<h2>👨‍💻 About Me</h2>
+**Open to:** Software Developer · Full-Stack Developer · Backend Developer · Software Engineering Intern
+
+## Featured Builds
+
+<sub>SELECTED WORK / FOUR APPLICATIONS / REAL-WORLD PROBLEMS</sub>
 
 <table width="100%">
 <tr>
-<td width="65%" valign="top">
-
-I'm a <b>B.Tech Computer Science & Engineering student</b> focused on building practical software and full-stack web applications.
-
-I enjoy working across the stack — building interfaces, developing APIs, working with databases and deploying applications.
-
-<br>
-
-• 💻 Full-Stack Development  
-• ⚛️ MERN Stack  
-• ☕ Java & Problem Solving  
-• 🔗 REST APIs & Backend Development  
-• 🚀 Building & Deploying Real-World Projects  
-
-</td>
-
-<td width="35%" align="center" valign="top">
-
-<h3>⚡ Focus</h3>
-
-<b>Frontend</b><br>
-React · HTML · CSS
-
-<br><br>
-
-<b>Backend</b><br>
-Node · Express · Flask
-
-<br><br>
-
-<b>Database</b><br>
-MongoDB · MySQL
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<p align="center"><b>Languages</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,cpp,c" />
-</p>
-
-<p align="center"><b>Frontend</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
-</p>
-
-<p align="center"><b>Backend</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
-</p>
-
-<p align="center"><b>Database & Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,vscode,idea,postman,npm,vercel" />
-</p>
-
----
-
-<h2>🚀 Featured Projects</h2>
-
-<table width="100%">
-<tr>
-
 <td width="50%" valign="top">
-
-<h3>💊 MedKart</h3>
-
-<p><b>Online Pharmacy Management System</b></p>
-
-<p>
-A full-stack MERN application for managing medicines, users,
-prescriptions and orders with authentication and admin functionality.
-</p>
-
-<p><b>Tech:</b> React · Node.js · Express · MongoDB · JWT</p>
-
-<p>
-🔐 Authentication & Authorization<br>
-💊 Medicine Management<br>
-🔎 Search & Browsing<br>
-🛒 Order Management<br>
-📄 Prescription Upload<br>
-👨‍💼 Admin Functionality<br>
-🔗 REST APIs
-</p>
-
-<p>
-<a href="https://medkart-online-pharmacy-management.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Demo-58A6FF?style=flat-square&logo=vercel&logoColor=white"/>
-</a>
-</p>
-
+<a href="https://shopcore.com"><img width="100%" src="./assets/shopcore.svg" alt="ShopCore — E-commerce platform: React, Node.js, Express, MongoDB, Cloudinary. Deployment pending; temporary URL."/></a>
+<h3>ShopCore</h3>
+<p>MERN e-commerce application with product management, user and admin authentication, REST APIs and Cloudinary image integration.</p>
+<p><a href="https://github.com/abhishekyadav77?tab=repositories&q=ShopCore">Find source on GitHub</a> · <a href="https://shopcore.com">Temporary URL</a> <sub>(deployment pending)</sub></p>
 </td>
-
 <td width="50%" valign="top">
-
-<h3>👤 Face Identification</h3>
-
-<p><b>Employee Identification & Attendance System</b></p>
-
-<p>
-A full-stack face recognition application for identifying employees
-and managing attendance through a camera-based system.
-</p>
-
-<p><b>Tech:</b> React · Flask · OpenCV · Python · face-recognition</p>
-
-<p>
-📷 Face Enrollment<br>
-👤 Employee Identification<br>
-🕐 Attendance Management<br>
-🔍 Face Recognition<br>
-📸 Camera-Based Recognition<br>
-🔗 React–Flask API Integration
-</p>
-
-<p>
-<a href="https://face-identification-software-dafo.onrender.com/">
-<img src="https://img.shields.io/badge/Live%20Demo-58A6FF?style=flat-square&logo=vercel&logoColor=white"/>
-</a>
-</p>
-
+<a href="https://devverse-three.vercel.app/"><img width="100%" src="./assets/devverse.svg" alt="Devverse — MERN developer blogging platform"/></a>
+<h3>Devverse</h3>
+<p>Developer-focused blogging platform for sharing technical knowledge and programming content, built with the MERN stack.</p>
+<p><a href="https://devverse-three.vercel.app/">Live demo ↗</a> · <a href="https://github.com/abhishekyadav77?tab=repositories&q=Devverse">Find source on GitHub</a></p>
 </td>
-
 </tr>
-</table>
-
----
-
-<h2 align="center">🌱 Learning & Goals</h2>
-
-<table align="center">
 <tr>
-
-<td align="center" valign="top" width="50%">
-
-<h3>🌱 Currently Learning</h3>
-
-<p align="center">
-⚛️ Advanced React<br>
-🟢 Node.js & Express.js<br>
-🍃 MongoDB & Database Design<br>
-🔗 REST API Development<br>
-🔐 Authentication & Authorization<br>
-☁️ Deployment & Production Practices
-</p>
-
+<td width="50%" valign="top">
+<a href="https://medkart-online-pharmacy-management.vercel.app/"><img width="100%" src="./assets/medkart.svg" alt="MedKart — MERN online pharmacy management system"/></a>
+<h3>MedKart</h3>
+<p>Online pharmacy management system with medicine browsing, JWT authentication, prescription uploads, orders and admin functionality.</p>
+<p><a href="https://medkart-online-pharmacy-management.vercel.app/">Live demo ↗</a> · <a href="https://github.com/abhishekyadav77?tab=repositories&q=MedKart">Find source on GitHub</a></p>
 </td>
-
-<td align="center" valign="top" width="50%">
-
-<h3>🎯 Goals</h3>
-
-<p align="center">
-🚀 Build Production-Ready Applications<br>
-💻 Strengthen MERN Development<br>
-⚙️ Improve Backend Engineering<br>
-🗄️ Design Better Databases & APIs<br>
-🌐 Deploy Real-World Projects<br>
-📈 Keep Improving Through Practice
-</p>
-
+<td width="50%" valign="top">
+<a href="https://face-identification-software-dafo.onrender.com/"><img width="100%" src="./assets/face.svg" alt="Face Identification — Python, OpenCV, Flask, React employee recognition and attendance management"/></a>
+<h3>Face Identification</h3>
+<p>Computer vision application for employee enrollment, camera-based identification and attendance management.</p>
+<p><a href="https://face-identification-software-dafo.onrender.com/">Live demo ↗</a> · <a href="https://github.com/abhishekyadav77?tab=repositories&q=face">Find source on GitHub</a></p>
 </td>
-
 </tr>
 </table>
 
----
+<div align="center">
+  <a href="https://github.com/abhishekyadav77?tab=repositories"><b>Explore all repositories ↗</b></a>
+</div>
 
-<h2 align="center">🧩 LeetCode</h2>
+## Experience
 
-<p align="center">
-  <b>Solving problems to strengthen problem-solving and coding skills.</b>
-</p>
+<img width="100%" src="./assets/experience.svg" alt="Northern Railway — Internship: Face Identification Software"/>
 
-<p align="center">
-  <a href="https://leetcode.com/u/abhishekyadav77/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-F89F1B?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-</p>
+**Northern Railway · Internship**
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/abhishekyadav77?theme=dark&font=Karma&ext=heatmap" />
-</p>
+- Worked on a camera-based employee identification and attendance application.
+- Used Python, OpenCV and face-recognition for identification functionality.
+- Integrated a React interface with Flask backend APIs.
 
----
+## Toolkit
 
-<h2 align="center">📊 GitHub Activity</h2>
+<sub>LANGUAGES / FRAMEWORKS / DATABASES / TOOLS</sub>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=abhishekyadav77&theme=tokyonight&hide_border=true" />
-</p>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Java · JavaScript · Python · C · C++ |
+| **Frontend** | React · HTML · CSS · Tailwind CSS · Vite |
+| **Backend** | Node.js · Express.js · Flask · REST APIs · JWT |
+| **Databases** | MongoDB · MySQL · SQLite |
+| **Developer tools** | Git · GitHub · VS Code · IntelliJ IDEA · Postman · npm |
+| **Deployment & media** | Vercel · Render · Cloudinary |
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/abhishekyadav77?label=Followers&style=flat-square&color=58A6FF"/>
-  <img src="https://img.shields.io/github/stars/abhishekyadav77?label=Stars&style=flat-square&color=7C3AED"/>
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,python,react,nodejs,express,mongodb,flask,mysql,git,github,postman&perline=6" alt="Java, JavaScript, Python, React, Node.js, Express, MongoDB, Flask, MySQL, Git, GitHub and Postman"/>
+</div>
 
----
+## Current Focus
 
-<h2 align="center">🐍 Contributions</h2>
+- **Problem solving:** Data Structures & Algorithms with Java, LeetCode practice.
+- **Frontend:** Advanced React, accessible and user-friendly interfaces.
+- **Backend:** RESTful APIs, authentication, database design and deployment.
+- **Career:** Build reliable applications and grow as a software engineer.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/abhishekyadav77/abhishekyadav77/output/github-contribution-grid-snake-dark.svg" />
-</p>
+## Engineering Activity
 
----
+<sub>CONSISTENCY / LEARNING / PROBLEM SOLVING</sub>
 
-<h2 align="center">💡 Developer Philosophy</h2>
+<a href="https://github.com/abhishekyadav77"><img width="100%" src="./assets/activity.svg" alt="Public GitHub repository count, public repository stars and followers"/></a>
 
-<p align="center">
-  <b>Build → Learn → Break → Fix → Understand → Improve → Repeat 🔁</b>
-</p>
+<div align="center">
+  <a href="https://github.com/abhishekyadav77"><img width="100%" src="https://streak-stats.demolab.com/?user=abhishekyadav77&amp;theme=dark&amp;hide_border=true&amp;background=0C1420&amp;ring=38D9F5&amp;fire=38D9F5&amp;currStreakLabel=38D9F5&amp;currStreakNum=A78BFA&amp;sideNums=E6EDF5" alt="GitHub contribution streak — open GitHub profile if unavailable"/></a>
+  <a href="https://github.com/abhishekyadav77">View GitHub profile ↗</a>
+  <br/><br/>
+  <a href="https://leetcode.com/u/abhishekyadav77/"><img src="https://leetcard.jacoblin.cool/abhishekyadav77?theme=dark&amp;font=JetBrains%20Mono&amp;ext=heatmap&amp;radius=12" alt="LeetCode problem-solving statistics — open profile if unavailable"/></a>
+  <br/>
+  <a href="https://leetcode.com/u/abhishekyadav77/">View LeetCode profile ↗</a>
+</div>
 
-<p align="center">
-  <i>"The best way to learn development is to build."</i>
-</p>
+### Contribution Trail
 
----
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/abhishekyadav77/abhishekyadav77/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+</div>
 
+## Let's Connect
 
-<h2 align="center">🤝 Let's Connect</h2>
+Interested in software development roles and internships where I can apply my skills, collaborate with professionals and contribute to meaningful software projects.
 
-<p align="center">
-  <a href="https://github.com/abhishekyadav77">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abhishekyadav77a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://abhishekyadav77.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-58A6FF?style=flat-square&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="mailto:yadavvikky012@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+<div align="center">
+  <a href="./Abhishek_Kumar_Yadav_Resume.pdf"><b>Resume</b></a> ·
+  <a href="https://abhishekyadav77.github.io/Portfolio/"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/abhishekyadav77a/"><b>LinkedIn</b></a> ·
+  <a href="mailto:yadavvikky012@gmail.com"><b>Email</b></a> ·
+  <a href="https://github.com/abhishekyadav77"><b>GitHub</b></a> ·
+  <a href="https://leetcode.com/u/abhishekyadav77/"><b>LeetCode</b></a>
 
-<p align="center">
-  Feel free to explore my repositories and connect with me.
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=58A6FF&center=true&vCenter=true&width=420&lines=while(alive)+%7B;build();+learn();+improve();;%7D" />
-</p>
-
-<p align="center">
-  <b>👋 Thanks for visiting my profile!</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:7C3AED&height=110&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=65"/>
-</p>
+  <br/><br/>
+  <img width="90" src="./assets/ay-logo.svg" alt="AY — Abhishek Yadav personal developer monogram"/>
+  <p><b>Build. Debug. Deploy. Repeat.</b></p>
+  <sub>ABHISHEK KUMAR YADAV / DEVELOPER SPACE</sub>
+</div>
