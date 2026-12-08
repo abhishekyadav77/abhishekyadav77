@@ -1,11 +1,130 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="250" viewBox="0 0 460 250" role="img" aria-label="ShopCore — E-COMMERCE — Product catalog • User / admin auth; REST APIs • Cloudinary — React / Node / MongoDB — DEPLOYMENT PENDING">
-  <title>ShopCore — E-COMMERCE — Product catalog • User / admin auth; REST APIs • Cloudinary — React / Node / MongoDB — DEPLOYMENT PENDING</title>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="460"
+     height="250"
+     viewBox="0 0 460 250"
+     role="img"
+     aria-label="ShopCore — E-COMMERCE — Product catalog • User / admin auth; REST APIs • Cloudinary — React / Node / MongoDB — EXPLORE LIVE">
+
+  <title>ShopCore — E-COMMERCE — Product catalog • User / admin auth; REST APIs • Cloudinary — React / Node / MongoDB — EXPLORE LIVE</title>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101D2C"/><stop offset="1" stop-color="#090D16"/></linearGradient>
-    <linearGradient id="accent"><stop stop-color="#38D9F5"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#8AA1BB" stroke-opacity=".065"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101D2C"/>
+      <stop offset="1" stop-color="#090D16"/>
+    </linearGradient>
+
+    <linearGradient id="accent">
+      <stop stop-color="#38D9F5"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <pattern id="grid" width="25" height="25"
+             patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25"
+            fill="none"
+            stroke="#8AA1BB"
+            stroke-opacity=".065"/>
+    </pattern>
   </defs>
-  <rect x="1" y="1" width="458" height="248" rx="16" fill="url(#bg)" stroke="#283A4C"/>
-  <rect x="2" y="2" width="456" height="246" rx="15" fill="url(#grid)"/>
-  <rect x="1" y="1" width="458" height="4" rx="2" fill="#38D9F5"/><rect x="20" y="20" width="61" height="58" rx="12" fill="#38D9F5" fill-opacity=".09" stroke="#38D9F5" stroke-opacity=".28"/><g transform="translate(26 26)" color="#38D9F5"><path d="M5 7H11L16 29H40L45 12H13M20 38h.1M38 38h.1" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="37" r="2.5" fill="currentColor"/><circle cx="38" cy="37" r="2.5" fill="currentColor"/></g><text x="98" y="39" fill="#38D9F5" font-family="monospace" font-size="12" font-weight="600" >E-COMMERCE</text><text x="440" y="39" fill="#8095AB" font-family="monospace" font-size="13" font-weight="600" text-anchor="end">01</text><text x="98" y="69" fill="#F5F8FC" font-family="sans-serif" font-size="26" font-weight="700" >ShopCore</text><text x="20" y="113" fill="#D0DEEB" font-family="sans-serif" font-size="17" font-weight="400" >Product catalog • User / admin auth</text><text x="20" y="139" fill="#9CB0C4" font-family="sans-serif" font-size="16" font-weight="400" >REST APIs • Cloudinary</text><path d="M20 159H440V159" stroke="#27374A" fill="none"/><text x="20" y="181" fill="#38D9F5" font-family="monospace" font-size="12" font-weight="600" >React / Node / MongoDB</text><rect x="20" y="198" width="420" height="33" rx="6" fill="#38D9F5" fill-opacity=".08" stroke="#38D9F5" stroke-opacity=".3"/><text x="34" y="219" fill="#38D9F5" font-family="monospace" font-size="12" font-weight="600" >DEPLOYMENT PENDING</text><text x="423" y="221" fill="#38D9F5" font-family="sans-serif" font-size="20" font-weight="600" text-anchor="end">↗</text>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="458" height="248"
+        rx="16" fill="url(#bg)" stroke="#283A4C"/>
+
+  <rect x="2" y="2" width="456" height="246"
+        rx="15" fill="url(#grid)"/>
+
+  <!-- Top accent -->
+  <rect x="1" y="1" width="458" height="4"
+        rx="2" fill="#38D9F5"/>
+
+  <!-- Icon background -->
+  <rect x="20" y="20" width="61" height="58"
+        rx="12" fill="#38D9F5" fill-opacity=".09"
+        stroke="#38D9F5" stroke-opacity=".28"/>
+
+  <!-- Shopping cart icon -->
+  <g transform="translate(26 26)" color="#38D9F5">
+    <path d="M5 7H11L16 29H40L45 12H13M20 38h.1M38 38h.1"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <circle cx="20" cy="37" r="2.5" fill="currentColor"/>
+    <circle cx="38" cy="37" r="2.5" fill="currentColor"/>
+  </g>
+
+  <!-- Project category -->
+  <text x="98" y="39"
+        fill="#38D9F5"
+        font-family="monospace"
+        font-size="12"
+        font-weight="600">E-COMMERCE</text>
+
+  <!-- Project number -->
+  <text x="440" y="39"
+        fill="#8095AB"
+        font-family="monospace"
+        font-size="13"
+        font-weight="600"
+        text-anchor="end">01</text>
+
+  <!-- Project title -->
+  <text x="98" y="69"
+        fill="#F5F8FC"
+        font-family="sans-serif"
+        font-size="26"
+        font-weight="700">ShopCore</text>
+
+  <!-- Project description -->
+  <text x="20" y="113"
+        fill="#D0DEEB"
+        font-family="sans-serif"
+        font-size="17"
+        font-weight="400">Product catalog • User / admin auth</text>
+
+  <text x="20" y="139"
+        fill="#9CB0C4"
+        font-family="sans-serif"
+        font-size="16"
+        font-weight="400">REST APIs • Cloudinary</text>
+
+  <!-- Divider -->
+  <path d="M20 159H440V159"
+        stroke="#27374A"
+        fill="none"/>
+
+  <!-- Technology stack -->
+  <text x="20" y="181"
+        fill="#38D9F5"
+        font-family="monospace"
+        font-size="12"
+        font-weight="600">React / Node / MongoDB</text>
+
+  <!-- Live demo button background -->
+  <rect x="20" y="198" width="420" height="33"
+        rx="6"
+        fill="#38D9F5"
+        fill-opacity=".08"
+        stroke="#38D9F5"
+        stroke-opacity=".3"/>
+
+  <!-- Live demo button text -->
+  <text x="34" y="219"
+        fill="#38D9F5"
+        font-family="monospace"
+        font-size="12"
+        font-weight="600">EXPLORE LIVE</text>
+
+  <!-- Arrow icon -->
+  <text x="423" y="221"
+        fill="#38D9F5"
+        font-family="sans-serif"
+        font-size="20"
+        font-weight="600"
+        text-anchor="end">↗</text>
+
 </svg>
