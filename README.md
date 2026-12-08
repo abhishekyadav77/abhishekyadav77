@@ -51,7 +51,7 @@ I enjoy building usable interfaces, connecting them to backend services and turn
 
 <td width="50%" valign="top">
 
-<a href="https://shopcore.com"><img width="100%" src="./assets/shopcore.svg" alt="ShopCore — Full-Stack E-Commerce Platform, deployment pending"/></a>
+<a href="https://shopcore-gamma.vercel.app/"><img width="100%" src="./assets/shopcore.svg" alt="ShopCore — Full-Stack E-Commerce Platform"/></a>
 
 <h3>ShopCore</h3>
 
@@ -79,7 +79,7 @@ MERN-based developer blogging platform for sharing technical knowledge, programm
 
 <td width="50%" align="center">
 
-<a href="https://github.com/abhishekyadav77?tab=repositories&amp;q=ShopCore"><img src="https://img.shields.io/badge/SOURCE_CODE-142536?style=for-the-badge&logo=github&logoColor=38D9F5" alt="ShopCore Source Code"/></a>&nbsp;<a href="https://shopcore.com"><img src="https://img.shields.io/badge/DEPLOYMENT_PENDING-142536?style=for-the-badge&logo=vercel&logoColor=FBBF64" alt="ShopCore Temporary URL — Deployment Pending"/></a>
+<a href="https://github.com/abhishekyadav77/Shopcore"><img src="https://img.shields.io/badge/SOURCE_CODE-142536?style=for-the-badge&logo=github&logoColor=38D9F5" alt="ShopCore Source Code"/></a>&nbsp;<a href="https://shopcore-gamma.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-142536?style=for-the-badge&logo=vercel&logoColor=38D9F5" alt="ShopCore Live Demo"/></a>
 
 </td>
 
